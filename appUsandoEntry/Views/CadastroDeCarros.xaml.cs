@@ -25,6 +25,8 @@ public partial class CadastroDeCarros : ContentPage
 	}
 
 	// Validação visual em tempo real - Placa do Carro
+	// NOTA: A máscara é aplicada pelo PlacaMaskBehavior
+	// Este método apenas valida se o campo está vazio
 	private void txtPlacaCarro_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		bool isEmpty = string.IsNullOrWhiteSpace(txtPlacaCarro.Text);
@@ -71,6 +73,14 @@ public partial class CadastroDeCarros : ContentPage
 		if (string.IsNullOrWhiteSpace(txtPlacaCarro.Text))
 		{
 			await DisplayAlert("Campo Obrigatório", "Por favor, preencha o campo Placa do Carro.", "OK");
+			txtPlacaCarro.Focus();
+			return;
+		}
+
+		// Validar formato da placa (ABC-1234)
+		if (txtPlacaCarro.Text.Length < 8 || !txtPlacaCarro.Text.Contains("-"))
+		{
+			await DisplayAlert("Formato Inválido", "A placa deve estar no formato ABC-1234", "OK");
 			txtPlacaCarro.Focus();
 			return;
 		}

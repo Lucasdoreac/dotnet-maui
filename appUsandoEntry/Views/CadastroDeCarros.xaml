@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:behaviors="clr-namespace:appUsandoEntry.Behaviors"
              x:Class="appUsandoEntry.Views.CadastroDeCarros"
              Title="Cadastro de Carros"
              BackgroundColor="CadetBlue"
@@ -65,17 +66,21 @@
                         <Label Text="Placa do Carro:"
                                FontAttributes="Bold"
                                TextColor="Maroon" />
-                        <Entry Placeholder="Placa do Carro"
+                        <Entry Placeholder="ABC-1234"
                                x:Name="txtPlacaCarro"
+                               MaxLength="8"
                                BackgroundColor="YellowGreen"
                                TextColor="White"
                                FontAttributes="Bold"
                                TextTransform="Uppercase"
                                ClearButtonVisibility="WhileEditing"
                                SemanticProperties.HeadingLevel="Level2"
-                               SemanticProperties.HintText="Digite a placa do carro em maiúsculas"
-                               SemanticProperties.Description="Campo para entrada da placa do veículo"
-                               TextChanged="txtPlacaCarro_TextChanged" />
+                               SemanticProperties.HintText="Digite a placa no formato ABC-1234"
+                               SemanticProperties.Description="Campo para entrada da placa do veículo com máscara automática">
+                            <Entry.Behaviors>
+                                <behaviors:PlacaMaskBehavior />
+                            </Entry.Behaviors>
+                        </Entry>
                         <Label x:Name="lblErroPlaca"
                                Text="⚠️ Campo obrigatório"
                                TextColor="Red"
