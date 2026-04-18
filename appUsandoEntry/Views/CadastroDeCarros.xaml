@@ -50,7 +50,14 @@
                                ClearButtonVisibility="WhileEditing"
                                SemanticProperties.HeadingLevel="Level2"
                                SemanticProperties.HintText="Digite o nome do carro"
-                               SemanticProperties.Description="Campo para entrada do nome do veículo" />
+                               SemanticProperties.Description="Campo para entrada do nome do veículo"
+                               TextChanged="txtNomeCarro_TextChanged" />
+                        <Label x:Name="lblErroNome"
+                               Text="⚠️ Campo obrigatório"
+                               TextColor="Red"
+                               FontSize="Micro"
+                               IsVisible="False"
+                               Margin="0,5,0,0" />
                     </StackLayout>
 
                     <!-- Placa do Carro -->
@@ -67,7 +74,14 @@
                                ClearButtonVisibility="WhileEditing"
                                SemanticProperties.HeadingLevel="Level2"
                                SemanticProperties.HintText="Digite a placa do carro em maiúsculas"
-                               SemanticProperties.Description="Campo para entrada da placa do veículo" />
+                               SemanticProperties.Description="Campo para entrada da placa do veículo"
+                               TextChanged="txtPlacaCarro_TextChanged" />
+                        <Label x:Name="lblErroPlaca"
+                               Text="⚠️ Campo obrigatório"
+                               TextColor="Red"
+                               FontSize="Micro"
+                               IsVisible="False"
+                               Margin="0,5,0,0" />
                     </StackLayout>
 
                     <!-- Ano do Carro -->
@@ -84,7 +98,14 @@
                                MaxLength="4"
                                SemanticProperties.HeadingLevel="Level2"
                                SemanticProperties.HintText="Digite o ano do carro"
-                               SemanticProperties.Description="Campo numérico para entrada do ano do veículo" />
+                               SemanticProperties.Description="Campo numérico para entrada do ano do veículo"
+                               TextChanged="txtAnoCarro_TextChanged" />
+                        <Label x:Name="lblErroAno"
+                               Text="⚠️ Campo obrigatório"
+                               TextColor="Red"
+                               FontSize="Micro"
+                               IsVisible="False"
+                               Margin="0,5,0,0" />
                     </StackLayout>
 
                     <!-- Botões conforme apostila -->
