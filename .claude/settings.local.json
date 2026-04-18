@@ -9,7 +9,8 @@
       "Bash(sed -i '' 's/br\\\\.edu\\\\.udf\\\\.primeiroapp/br\\\\.edu\\\\.udf/g' appUsandoFlyoutPage.csproj)",
       "Bash(sed -i '' 's/primeiroApp/appUsandoEntry/g' appUsandoEntry.csproj)",
       "Bash(sed -i '' 's/Primeiro Aplicativo/Usando Entry/g' appUsandoEntry.csproj)",
-      "Bash(sed -i '' 's/br\\\\.edu\\\\.udf\\\\.primeiroapp/br\\\\.edu\\\\.udf\\\\.appusandoentry/g' appUsandoEntry.csproj)"
+      "Bash(sed -i '' 's/br\\\\.edu\\\\.udf\\\\.primeiroapp/br\\\\.edu\\\\.udf\\\\.appusandoentry/g' appUsandoEntry.csproj)",
+      "mcp__code-graph__impact_analysis"
     ]
   }
 }
